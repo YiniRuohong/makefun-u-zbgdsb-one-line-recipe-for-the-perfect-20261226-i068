@@ -1,0 +1,2 @@
+export const ENTRY =
+  "Simmer pork bones, charred onion, kombu 8 hours, season with soy-mirin tare, boil ramen 90 seconds, top with chashu, jammy egg and scallion, add scorched scallion oil: that smoke is the whole trick.";
